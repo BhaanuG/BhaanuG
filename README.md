@@ -54,7 +54,7 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <img
-        src="https://github-readme-stats.vercel.app/api?username=bhaanug&show_icons=true&theme=nightowl&hide_border=true&bg_color=00000000&count_private=true&hide_rank=true&cache_seconds=1800"
+        src="https://github-stats-extended.vercel.app/api?username=bhaanug&show_icons=true&theme=nightowl&hide_border=true&bg_color=00000000&count_private=true&hide_rank=true&cache_seconds=1800"
         width="100%"
         alt="Bhaanu G GitHub Stats"
       />
@@ -74,7 +74,7 @@
 <p align="center">
   <img
     width="500px"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaanug&layout=compact&theme=nightowl&hide_border=true&langs_count=10&cache_seconds=1800"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=bhaanug&layout=compact&theme=nightowl&hide_border=true&langs_count=10&cache_seconds=1800"
     alt="Most Used Languages"
   />
 </p>
@@ -100,7 +100,7 @@
 <p align="center">
   <img
     height="280em"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=bhaanug&theme=nightowl&radius=10&hide_border=true"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhaanug&theme=nightowl"
     alt="GitHub Activity Graph"
     width="100%"
   />
