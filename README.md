@@ -100,7 +100,7 @@
 <p align="center">
   <img
     height="280em"
-    src="https://raw.githubusercontent.com/BhaanuG/BhaanuG/output/activity-graph.svg"
+    src="https://raw.githubusercontent.com/BhaanuG/BhaanuG/activity-graph/activity-graph.svg"
     alt="GitHub Activity Graph"
     width="100%"
   />
