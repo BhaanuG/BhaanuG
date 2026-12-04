@@ -100,7 +100,7 @@
 <p align="center">
   <img
     height="280em"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhaanug&theme=nightowl"
+    src="https://raw.githubusercontent.com/BhaanuG/BhaanuG/output/activity-graph.svg"
     alt="GitHub Activity Graph"
     width="100%"
   />
