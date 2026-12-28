@@ -116,11 +116,13 @@
 
 <h2 align="center">🏆 Achievements & Highlights</h2>
 
+<!-- ACHIEVEMENTS:START -->
 <p align="center">
   <a href="https://github.com/BhaanuG?tab=achievements" target="_blank">
     <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" title="Achievement: YOLO" />
   </a>
 </p>
+<!-- ACHIEVEMENTS:END -->
 
 <p align="center">
   <img src="https://img.shields.io/badge/Developer%20Program-Member-0969DA?style=flat-square&logo=github&logoColor=white" alt="Developer Program Member" />

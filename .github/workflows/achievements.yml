@@ -1,0 +1,69 @@
+name: Update Achievements
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/achievements.yml"
+
+jobs:
+  update-achievements:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch GitHub Achievements and update README
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const owner = context.repo.owner;
+            const res = await fetch(`https://github.com/${owner}?tab=achievements`);
+            const html = await res.text();
+
+            const imgRegex = /<img[^>]+src="(https:\/\/github\.githubassets\.com\/assets\/[^"]+)"[^>]+alt="Achievement: ([^"]+)"[^>]*>/g;
+            const seen = new Set();
+            const badges = [];
+            let match;
+            while ((match = imgRegex.exec(html)) !== null) {
+              const src = match[1];
+              const name = match[2];
+              if (!seen.has(name)) {
+                seen.add(name);
+                badges.push(
+                  `  <a href="https://github.com/${owner}?tab=achievements" target="_blank">\n` +
+                  `    <img src="${src}" width="90" alt="Achievement: ${name}" title="Achievement: ${name}" />\n` +
+                  `  </a>`
+                );
+              }
+            }
+
+            if (badges.length === 0) {
+              core.info('No achievements parsed; skipping update.');
+              return;
+            }
+
+            const block = `<p align="center">\n${badges.join('\n  &nbsp;\n')}\n</p>`;
+            const readmePath = 'README.md';
+            const content = fs.readFileSync(readmePath, 'utf8');
+            const updated = content.replace(
+              /<!-- ACHIEVEMENTS:START -->[\s\S]*?<!-- ACHIEVEMENTS:END -->/,
+              `<!-- ACHIEVEMENTS:START -->\n${block}\n<!-- ACHIEVEMENTS:END -->`
+            );
+
+            if (updated !== content) {
+              fs.writeFileSync(readmePath, updated, 'utf8');
+            }
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Update GitHub achievements" && git push)
