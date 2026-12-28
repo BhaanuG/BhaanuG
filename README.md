@@ -119,6 +119,10 @@
 <!-- ACHIEVEMENTS:START -->
 <p align="center">
   <a href="https://github.com/BhaanuG?tab=achievements" target="_blank">
+    <img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="90" alt="Achievement: Quickdraw" title="Achievement: Quickdraw" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/BhaanuG?tab=achievements" target="_blank">
     <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" title="Achievement: YOLO" />
   </a>
 </p>
