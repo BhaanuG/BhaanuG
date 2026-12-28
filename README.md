@@ -54,7 +54,7 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <img
-        src="https://github-stats-extended.vercel.app/api?username=bhaanug&show_icons=true&theme=nightowl&hide_border=true&bg_color=00000000&count_private=true&hide_rank=true&cache_seconds=1800"
+        src="https://raw.githubusercontent.com/BhaanuG/BhaanuG/stats/stats.svg"
         width="100%"
         alt="Bhaanu G GitHub Stats"
       />
@@ -74,7 +74,7 @@
 <p align="center">
   <img
     width="500px"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=bhaanug&layout=compact&theme=nightowl&hide_border=true&langs_count=10&cache_seconds=1800"
+    src="https://raw.githubusercontent.com/BhaanuG/BhaanuG/stats/top-langs.svg"
     alt="Most Used Languages"
   />
 </p>
@@ -137,11 +137,11 @@
 
 | 🚀 Project | 📖 Description |
 | :--- | :--- |
-| **[FableBox](https://github.com/BhaanuG/FableBox)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
-| **[Academic-Registration-Portal-Y24](https://github.com/BhaanuG/Academic-Registration-Portal-Y24)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
-| **[G-Bhaanu](https://github.com/BhaanuG/G-Bhaanu)** | No description provided. |
-| **[Zyndex](https://github.com/BhaanuG/Zyndex)** | No description provided. |
-| **[Zyndex-Frontend](https://github.com/BhaanuG/Zyndex-Frontend)** | No description provided. |
+| **[Zyndex](https://github.com/BhaanuG/Zyndex-MS)** | Academic registration portal & digital library platform with modern microservices. |
+| **[Academic Registration Portal](https://github.com/BhaanuG/Academic-Registration-Portal-Y23)** | Enterprise registration & 5D cohort faculty preference engine for KLEF. |
+| **[EduQuest](https://github.com/BhaanuG/EduQuest-Path)** | Educational platform development & career roadmap system. |
+| **[Fundwise](https://github.com/BhaanuG)** | Scholarship and financial-aid management system. |
+| **[GBS Ai](https://github.com/BhaanuG)** | ISRO-focused question-answer intelligent chatbot. |
 
 </div>
 <!-- PROJECTS:END -->
