@@ -1,0 +1,62 @@
+name: Update Featured Projects
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/projects.yml"
+
+jobs:
+  update-projects:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch repos and update README
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const owner = context.repo.owner;
+            const { data: repos } = await github.rest.repos.listForUser({
+              username: owner,
+              type: 'owner',
+              sort: 'updated',
+              direction: 'desc',
+              per_page: 20
+            });
+
+            const featured = repos
+              .filter(r => !r.fork && r.name.toLowerCase() !== owner.toLowerCase())
+              .slice(0, 5);
+
+            const rows = featured.map(r => {
+              const desc = (r.description || 'No description provided.').replace(/\|/g, '\\|');
+              return `| **[${r.name}](${r.html_url})** | ${desc} |`;
+            }).join('\n');
+
+            const table = `<div align="center">\n\n| 🚀 Project | 📖 Description |\n| :--- | :--- |\n${rows}\n\n</div>`;
+
+            const readmePath = 'README.md';
+            const content = fs.readFileSync(readmePath, 'utf8');
+            const updated = content.replace(
+              /<!-- PROJECTS:START -->[\s\S]*?<!-- PROJECTS:END -->/,
+              `<!-- PROJECTS:START -->\n${table}\n<!-- PROJECTS:END -->`
+            );
+
+            if (updated !== content) {
+              fs.writeFileSync(readmePath, updated, 'utf8');
+            }
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Update featured projects" && git push)
