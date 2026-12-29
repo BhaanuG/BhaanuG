@@ -143,11 +143,11 @@
 
 | 🚀 Project | 📖 Description |
 | :--- | :--- |
-| **[Zyndex](https://github.com/BhaanuG/Zyndex-MS)** | Academic registration portal & digital library platform with modern microservices. |
-| **[Academic Registration Portal](https://github.com/BhaanuG/Academic-Registration-Portal-Y23)** | Enterprise registration & 5D cohort faculty preference engine for KLEF. |
-| **[EduQuest](https://github.com/BhaanuG/EduQuest-Path)** | Educational platform development & career roadmap system. |
-| **[Fundwise](https://github.com/BhaanuG)** | Scholarship and financial-aid management system. |
-| **[GBS Ai](https://github.com/BhaanuG)** | ISRO-focused question-answer intelligent chatbot. |
+| **[FableBox](https://github.com/BhaanuG/FableBox)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
+| **[Academic-Registration-Portal-Y24](https://github.com/BhaanuG/Academic-Registration-Portal-Y24)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
+| **[G-Bhaanu](https://github.com/BhaanuG/G-Bhaanu)** | No description provided. |
+| **[Zyndex](https://github.com/BhaanuG/Zyndex)** | No description provided. |
+| **[Zyndex-Frontend](https://github.com/BhaanuG/Zyndex-Frontend)** | No description provided. |
 
 </div>
 <!-- PROJECTS:END -->
