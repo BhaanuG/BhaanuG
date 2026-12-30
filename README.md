@@ -143,11 +143,11 @@
 
 | 🚀 Project | 📖 Description |
 | :--- | :--- |
+| **[YearCraft](https://github.com/BhaanuG/YearCraft)** | No description provided. |
 | **[FableBox](https://github.com/BhaanuG/FableBox)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
 | **[Academic-Registration-Portal-Y24](https://github.com/BhaanuG/Academic-Registration-Portal-Y24)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
 | **[G-Bhaanu](https://github.com/BhaanuG/G-Bhaanu)** | No description provided. |
 | **[Zyndex](https://github.com/BhaanuG/Zyndex)** | No description provided. |
-| **[Zyndex-Frontend](https://github.com/BhaanuG/Zyndex-Frontend)** | No description provided. |
 
 </div>
 <!-- PROJECTS:END -->
