@@ -117,37 +117,23 @@
 <h2 align="center">🧩 Problem Solving & Competitive Programming</h2>
 
 <p align="center">
+  <a href="https://leetcode.com/u/BhaanuG/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-BhaanuG-011627?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0b2942" alt="LeetCode" /></a>&nbsp;
+  <a href="https://www.codechef.com/users/g_bhaanu_01" target="_blank"><img src="https://img.shields.io/badge/CodeChef-g__bhaanu__01-011627?style=flat-square&logo=codechef&logoColor=d6deeb&labelColor=0b2942" alt="CodeChef" /></a>&nbsp;
+  <a href="https://codeforces.com/profile/BhaanuG" target="_blank"><img src="https://img.shields.io/badge/Codeforces-BhaanuG-011627?style=flat-square&logo=codeforces&logoColor=36BCF7&labelColor=0b2942" alt="Codeforces" /></a>&nbsp;
+  <a href="https://www.hackerrank.com/profile/BhaanuG" target="_blank"><img src="https://img.shields.io/badge/HackerRank-BhaanuG-011627?style=flat-square&logo=hackerrank&logoColor=00EA64&labelColor=0b2942" alt="HackerRank" /></a>
+</p>
+
+<br/>
+
+<p align="center">
   <a href="https://leetcode.com/u/BhaanuG/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-BhaanuG-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/g_bhaanu_01" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-g__bhaanu__01-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+    <img src="https://leetcard.jacoblin.cool/BhaanuG?theme=nord&font=Fira%20Code&ext=heatmap" width="49%" alt="LeetCode Stats" />
   </a>
   &nbsp;
   <a href="https://codeforces.com/profile/BhaanuG" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-BhaanuG-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  &nbsp;
-  <a href="https://www.hackerrank.com/profile/BhaanuG" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-BhaanuG-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=BhaanuG&theme=nightowl&hide_border=true" width="48%" alt="Codeforces Stats" />
   </a>
 </p>
-
-<table align="center" width="90%" border="0">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://leetcode.com/u/BhaanuG/" target="_blank">
-        <img src="https://leetcard.jacoblin.cool/BhaanuG?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="LeetCode Stats" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://codeforces.com/profile/BhaanuG" target="_blank">
-        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=BhaanuG&theme=nightowl" width="100%" alt="Codeforces Stats" />
-      </a>
-    </td>
-  </tr>
-</table>
 
 ---
 
