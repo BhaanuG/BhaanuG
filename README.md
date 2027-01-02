@@ -177,6 +177,8 @@
   <img src="./assets/badges/oracle-oci-ai-foundations.png" width="115" alt="Oracle OCI AI Foundations Associate" title="Oracle Certified Foundations Associate: OCI AI Foundations (2025)" />
   &nbsp;&nbsp;
   <img src="./assets/badges/oracle-ai-for-you.png" width="115" alt="Oracle AI for You" title="Oracle: AI for You" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/oracle-apex-foundations.png" width="115" alt="Oracle APEX Foundations" title="Oracle APEX Foundations" />
 </p>
 
 ---
