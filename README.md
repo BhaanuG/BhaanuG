@@ -166,11 +166,11 @@
 
 | 🚀 Project | 📖 Description |
 | :--- | :--- |
-| **[YearCraft](https://github.com/BhaanuG/YearCraft)** | No description provided. |
-| **[FableBox](https://github.com/BhaanuG/FableBox)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
-| **[Academic-Registration-Portal-Y24](https://github.com/BhaanuG/Academic-Registration-Portal-Y24)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
-| **[G-Bhaanu](https://github.com/BhaanuG/G-Bhaanu)** | No description provided. |
+| **[KLEF-ACM](https://github.com/BhaanuG/KLEF-ACM)** | The official digital platform of the KLEF ACM Student Chapter at KL University, connecting aspiring computing professionals through technical events, coding competitions, workshops, and collaborative learning. Built to showcase chapter initiatives, empower student innovation, and strengthen the campus computing community. |
+| **[CSE-2-Registration-Frontend](https://github.com/BhaanuG/CSE-2-Registration-Frontend)** | A dedicated registration platform for the Department of CSE-2 at KL University, designed to simplify student registrations and departmental activities through a unified digital interface. Built with Next.js, with an emphasis on accessibility, responsive design, usability, and efficient registration workflows. |
+| **[YearCraft](https://github.com/BhaanuG/YearCraft)** | YearCraft is a privacy-first personal life management platform built with Rust, unifying goals, habits, finances, wellness, and focused work. It transforms everyday activity into actionable insights, intelligent planning, and meaningful progress, helping individuals shape their lives with intention. |
 | **[Zyndex](https://github.com/BhaanuG/Zyndex)** | No description provided. |
+| **[Academic-Registration-Portal-Y24](https://github.com/BhaanuG/Academic-Registration-Portal-Y24)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
 
 </div>
 <!-- PROJECTS:END -->
