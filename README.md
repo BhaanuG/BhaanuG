@@ -1,4 +1,4 @@
-<p align="center">
+ran<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hey+%F0%9F%91%8B+I'm+Bhaanu+Gali" alt="Hey I'm Bhaanu Gali" />
 </p>
 
@@ -157,28 +157,6 @@
   <img src="https://img.shields.io/badge/Developer%20Program-Member-0969DA?style=flat-square&logo=github&logoColor=white" alt="Developer Program Member" />
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/GitHub-PRO-8957E5?style=flat-square&logo=github&logoColor=white" alt="GitHub PRO" />
-</p>
-
----
-
-<h2 align="center">🏅 Certifications & Badges</h2>
-
-<p align="center">
-  <img src="./assets/badges/aws-certified-ai-practitioner.png" width="115" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner (Foundational)" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/aws-academy-cloud-foundations.png" width="115" alt="AWS Academy Cloud Foundations" title="AWS Academy Cloud Foundations" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/gcp-prompt-design-vertex-ai.png" width="115" alt="Google Cloud Prompt Design in Vertex AI" title="Google Cloud: Prompt Design in Vertex AI" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/oracle-oci-genai-pro.png" width="115" alt="Oracle OCI Generative AI Professional" title="Oracle Certified Professional: OCI Generative AI (2025)" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/oracle-ai-vector-search-pro.png" width="115" alt="Oracle AI Vector Search Professional" title="Oracle Certified Professional: Oracle AI Vector Search (2025)" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/oracle-oci-ai-foundations.png" width="115" alt="Oracle OCI AI Foundations Associate" title="Oracle Certified Foundations Associate: OCI AI Foundations (2025)" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/oracle-ai-for-you.png" width="115" alt="Oracle AI for You" title="Oracle: AI for You" />
-  &nbsp;&nbsp;
-  <img src="./assets/badges/oracle-apex-foundations.png" width="115" alt="Oracle APEX Foundations" title="Oracle APEX Foundations" />
 </p>
 
 ---
