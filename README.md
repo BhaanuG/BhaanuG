@@ -161,6 +161,41 @@ ran<p align="center">
 
 ---
 
+<h2 align="center">🏅 Badges</h2>
+
+<table align="center" width="90%" border="0">
+  <tr>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/aws-certified-ai-practitioner.png" width="110" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner (Foundational)" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/aws-academy-cloud-foundations.png" width="110" alt="AWS Academy Cloud Foundations" title="AWS Academy Cloud Foundations" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/gcp-prompt-design-vertex-ai.png" width="110" alt="Google Cloud Prompt Design in Vertex AI" title="Google Cloud: Prompt Design in Vertex AI" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/oracle-oci-genai-pro.png" width="110" alt="Oracle OCI Generative AI Professional" title="Oracle Certified Professional: OCI Generative AI (2025)" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/oracle-ai-vector-search-pro.png" width="110" alt="Oracle AI Vector Search Professional" title="Oracle Certified Professional: Oracle AI Vector Search (2025)" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/oracle-oci-ai-foundations.png" width="110" alt="Oracle OCI AI Foundations Associate" title="Oracle Certified Foundations Associate: OCI AI Foundations (2025)" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/oracle-apex-foundations.png" width="110" alt="Oracle APEX Foundations" title="Oracle APEX Foundations" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="./assets/badges/oracle-ai-for-you.png" width="110" alt="Oracle AI for You" title="Oracle: AI for You" />
+    </td>
+  </tr>
+</table>
+
+---
+
 <h2 align="center">🚀 Featured Projects</h2>
 
 <!-- PROJECTS:START -->
