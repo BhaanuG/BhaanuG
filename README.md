@@ -159,6 +159,26 @@
 
 ---
 
+<h2 align="center">🏅 Certifications & Badges</h2>
+
+<p align="center">
+  <img src="./assets/badges/aws-certified-ai-practitioner.png" width="115" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner (Foundational)" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/aws-academy-cloud-foundations.png" width="115" alt="AWS Academy Cloud Foundations" title="AWS Academy Cloud Foundations" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/gcp-prompt-design-vertex-ai.png" width="115" alt="Google Cloud Prompt Design in Vertex AI" title="Google Cloud: Prompt Design in Vertex AI" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/oracle-oci-genai-pro.png" width="115" alt="Oracle OCI Generative AI Professional" title="Oracle Certified Professional: OCI Generative AI (2025)" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/oracle-ai-vector-search-pro.png" width="115" alt="Oracle AI Vector Search Professional" title="Oracle Certified Professional: Oracle AI Vector Search (2025)" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/oracle-oci-ai-foundations.png" width="115" alt="Oracle OCI AI Foundations Associate" title="Oracle Certified Foundations Associate: OCI AI Foundations (2025)" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/oracle-ai-for-you.png" width="115" alt="Oracle AI for You" title="Oracle: AI for You" />
+</p>
+
+---
+
 <h2 align="center">🚀 Featured Projects</h2>
 
 <!-- PROJECTS:START -->
